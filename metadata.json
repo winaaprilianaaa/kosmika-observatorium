@@ -1,0 +1,6 @@
+{
+  "name": "Kosmika — Observatorium & Simulator Antariksa",
+  "description": "Website astronomi interaktif dalam HTML murni dengan simulator orbit Tata Surya, katalog objek antariksa, tabel data planet, dan kronologi eksplorasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
